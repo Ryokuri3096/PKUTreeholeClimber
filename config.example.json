@@ -1,0 +1,5 @@
+{
+  "token": "在这里填入浏览器 Cookie 中 pku_token 的值",
+  "uuid": "在这里填入浏览器 localStorage 中 pku-uuid 的完整值（形如 Web_PKUHOLE_2.0.0_WEB_UUID_xxxx）",
+  "cookie": ""
+}
